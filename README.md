@@ -2,20 +2,21 @@
 
 A Node.js + Express API with PostgreSQL, Prisma ORM, and WebSocket support for real-time polling.
 
+## Features
+- User management with password hashing
+- Poll creation and management  
+- Real-time vote updates via WebSocket
+- Vote validation (one vote per user per poll)
+
 ## Setup Instructions
 
-1. Install dependencies: `npm install`
-2. Setup database: `npm run db:generate && npm run db:migrate`
-3. Seed database: `npm run db:seed`
-4. Start server: `npm start`
+### Prerequisites
+- Node.js (v16+)
+- PostgreSQL
+- Git
 
-Server runs on http://localhost:3000
-
-## API Endpoints
-
-- POST /users - Create user
-- GET /users/:id - Get user
-- POST /polls - Create poll
-- GET /polls/:pollId - Get poll
-- POST /polls/:pollId/vote - Cast vote
-- GET /polls/:pollId/results - Get results
+### Installation
+1. Clone the repository:
+```bash
+   git clone https://github.com/muralikrishna-4219/real-time-polling-api.git
+   cd real-time-polling-api
